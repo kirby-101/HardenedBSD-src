@@ -1,12 +1,12 @@
 | Branch | __FreeBSD_version | Last commit |
 |---|---:|---|
 | [freebsd/15-stable/main](../../tree/freebsd/15-stable/main) | 1502502 | 19.12.26 04:52 |
-| [freebsd/current/main](../../tree/freebsd/current/main) | 1600033 | 19.12.26 13:20 |
+| [freebsd/current/main](../../tree/freebsd/current/main) | 1600033 | 19.12.26 22:34 |
 | [hardened/15-stable/main](../../tree/hardened/15-stable/main) | 1502502 | 19.12.26 20:56 |
 | [hardened/15-stable/pledge](../../tree/hardened/15-stable/pledge) | 1501506 | 30.10.26 06:01 |
 | [hardened/current/cross-dso-cfi](../../tree/hardened/current/cross-dso-cfi) | 1600026 | 01.10.26 00:01 |
-| [hardened/current/master](../../tree/hardened/current/master) | 1600033 | 20.12.26 01:07 |
-| [hardened/current/pledge](../../tree/hardened/current/pledge) | 1600033 | 20.12.26 00:02 |
+| [hardened/current/master](../../tree/hardened/current/master) | 1600033 | 20.12.26 06:02 |
+| [hardened/current/pledge](../../tree/hardened/current/pledge) | 1600033 | 20.12.26 06:03 |
 | [hardened/hbsdfw/main](../../tree/hardened/hbsdfw/main) | 1600029 | 30.10.26 00:01 |
 | [quarterly/hardened/15-stable/main-2026q2](../../tree/quarterly/hardened/15-stable/main-2026q2) | 1500507 | 10.06.26 21:53 |
 | [quarterly/hardened/15-stable/main-2026q3](../../tree/quarterly/hardened/15-stable/main-2026q3) | 1501501 | 29.08.26 17:32 |
