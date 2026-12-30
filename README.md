@@ -1,7 +1,7 @@
 | Branch | __FreeBSD_version | Last commit |
 |---|---:|---|
 | [freebsd/15-stable/main](../../tree/freebsd/15-stable/main) | 1502502 | 29.12.26 16:23 |
-| [freebsd/current/main](../../tree/freebsd/current/main) | 1600034 | 29.12.26 22:26 |
+| [freebsd/current/main](../../tree/freebsd/current/main) | 1600034 | 30.12.26 00:46 |
 | [hardened/15-stable/main](../../tree/hardened/15-stable/main) | 1502502 | 30.12.26 00:01 |
 | [hardened/15-stable/pledge](../../tree/hardened/15-stable/pledge) | 1501506 | 30.10.26 06:01 |
 | [hardened/current/cross-dso-cfi](../../tree/hardened/current/cross-dso-cfi) | 1600026 | 01.10.26 00:01 |
